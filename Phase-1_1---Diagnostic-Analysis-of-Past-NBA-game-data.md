@@ -1,4 +1,4 @@
-## Using the Pivot Table, we have created Winning Probability based on 3 factors :
+## Using the `Pivot Table`, for creating _Winning Probability_ based on 3 factors :
 
 ### - Probability based on Winning Matches
 <img width="1120" alt="image" src="https://user-images.githubusercontent.com/50726346/160530523-810690a4-38ac-4294-a98e-52a5566b20a3.png">
